@@ -87,4 +87,3 @@ I'm interested in data analytics, business intelligence, and applied machine lea
 *Thanks for visiting.*
 
 </div>
-
